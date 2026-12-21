@@ -53,7 +53,8 @@ sudo dnf update -y
 sudo dnf -y install langpacks-core-pt_BR langpacks-pt_BR \
 glibc-langpack-pt libreoffice libreoffice-langpack-pt-BR \
 vlc tmux neovim x265 x264 sox lame twolame gimp google-chrome-stable \
-meld geany ksnip rclone rsync lynis calibre mpv --allowerasing --skip-unavailable
+meld geany ksnip rclone rsync lynis calibre mpv perl-Digest-SHA \
+--allowerasing --skip-unavailable
 
 
 
